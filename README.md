@@ -72,7 +72,7 @@ mvn test
 A JaCoCo kódlefedettségi jelentés a build után az alábbi helyen nyitható meg:
 target/site/jacoco/index.html
 
-Készítette
+9. Készítette
 
 Név: Bartha Szabolcs
 Neptun kód: QVJI09
