@@ -1,0 +1,76 @@
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Saved board to text file C:\Users\robik\AppData\Local\Temp\junit-7149701903204537780\board.txt
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Loaded board from text file C:\Users\robik\AppData\Local\Temp\junit-7149701903204537780\board.txt
+2026-12-10 19:35:59 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 19:35:59 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 19:35:59 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Anna
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.p.XmlGameRepository - Saved game state to XML file C:\Users\robik\AppData\Local\Temp\junit-3474331291272149035\savegame.xml
+2026-12-10 19:35:59 [main] INFO  h.n.p.r.p.XmlGameRepository - Loaded game state from XML file C:\Users\robik\AppData\Local\Temp\junit-3474331291272149035\savegame.xml
+2026-12-10 19:36:00 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=B, direction=LEFT, steps=2]
+2026-12-10 19:36:00 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=2]
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Saved board to text file C:\Users\robik\AppData\Local\Temp\junit-6689814432597473355\board.txt
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Loaded board from text file C:\Users\robik\AppData\Local\Temp\junit-6689814432597473355\board.txt
+2026-12-10 20:48:35 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 20:48:35 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 20:48:35 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Anna
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.p.XmlGameRepository - Saved game state to XML file C:\Users\robik\AppData\Local\Temp\junit-6784979672555975829\savegame.xml
+2026-12-10 20:48:35 [main] INFO  h.n.p.r.p.XmlGameRepository - Loaded game state from XML file C:\Users\robik\AppData\Local\Temp\junit-6784979672555975829\savegame.xml
+2026-12-10 20:48:35 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=B, direction=LEFT, steps=2]
+2026-12-10 20:48:35 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=2]
+2026-12-10 20:52:12 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 20:53:30 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=1]
+2026-12-10 20:53:30 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=6, direction=UP, steps=1]
+2026-12-10 20:53:30 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=6, direction=UP, steps=1]
+2026-12-10 20:54:40 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Saved board to text file board.txt
+2026-12-10 20:56:42 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-10 20:56:42 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Loaded board from text file board.txt
+2026-12-10 20:56:52 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Loaded board from text file board.txt
+2026-12-11 09:09:41 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:10:29 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=1, direction=DOWN, steps=2]
+2026-12-11 09:10:29 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=3, direction=RIGHT, steps=2]
+2026-12-11 09:10:29 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=3, direction=RIGHT, steps=2]
+2026-12-11 09:11:36 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=4]
+2026-12-11 09:11:36 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=6, direction=UP, steps=3]
+2026-12-11 09:11:36 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=6, direction=UP, steps=3]
+2026-12-11 09:11:48 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=4, direction=RIGHT, steps=3]
+2026-12-11 09:11:48 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=2, direction=DOWN, steps=1]
+2026-12-11 09:11:48 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=2, direction=DOWN, steps=1]
+2026-12-11 09:12:02 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=3]
+2026-12-11 09:12:02 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=B, direction=LEFT, steps=1]
+2026-12-11 09:12:02 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=B, direction=LEFT, steps=1]
+2026-12-11 09:12:21 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=2, direction=UP, steps=3]
+2026-12-11 09:12:21 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=2, direction=DOWN, steps=3]
+2026-12-11 09:12:21 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=2, direction=DOWN, steps=3]
+2026-12-11 09:12:25 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=2, direction=UP, steps=3]
+2026-12-11 09:12:25 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=B, direction=LEFT, steps=2]
+2026-12-11 09:12:25 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=B, direction=LEFT, steps=2]
+2026-12-11 09:12:32 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=4, direction=LEFT, steps=4]
+2026-12-11 09:12:32 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=5, direction=DOWN, steps=1]
+2026-12-11 09:12:32 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=5, direction=DOWN, steps=1]
+2026-12-11 09:12:44 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=5, direction=DOWN, steps=2]
+2026-12-11 09:12:44 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=4, direction=RIGHT, steps=2]
+2026-12-11 09:12:44 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=4, direction=RIGHT, steps=2]
+2026-12-11 09:12:54 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=2]
+2026-12-11 09:12:54 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player robi
+2026-12-11 09:48:33 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:55:32 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:55:54 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Saved board to text file C:\Users\robik\AppData\Local\Temp\junit-899549084285763164\board.txt
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.persistence.BoardFileHandler - Loaded board from text file C:\Users\robik\AppData\Local\Temp\junit-899549084285763164\board.txt
+2026-12-11 09:56:37 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:56:37 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:56:37 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Anna
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.p.JdbcHighScoreRepository - Recorded win for player Szabi
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.p.XmlGameRepository - Saved game state to XML file C:\Users\robik\AppData\Local\Temp\junit-8731106931372577896\savegame.xml
+2026-12-11 09:56:37 [main] INFO  h.n.p.r.p.XmlGameRepository - Loaded game state from XML file C:\Users\robik\AppData\Local\Temp\junit-8731106931372577896\savegame.xml
+2026-12-11 09:56:38 [main] DEBUG h.n.p.r.service.AiMoveGenerator - AI selected move Move[vehicleId=B, direction=LEFT, steps=2]
+2026-12-11 09:56:38 [main] DEBUG h.n.p.rushhour.service.BoardUpdater - Applied move Move[vehicleId=A, direction=RIGHT, steps=2]
+2026-12-11 09:56:48 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
+2026-12-11 09:56:57 [main] DEBUG h.n.p.r.p.JdbcHighScoreRepository - Initialized high_scores table in H2 database
