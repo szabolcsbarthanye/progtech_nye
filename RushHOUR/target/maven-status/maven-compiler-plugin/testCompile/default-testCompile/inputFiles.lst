@@ -1,0 +1,12 @@
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\commands\CommandHandlerTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\persistence\BoardFileHandlerTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\persistence\JdbcHighScoreRepositoryTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\persistence\XmlGameRepositoryTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\AiMoveGeneratorTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\BoardUpdaterTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\DefaultBoardFactoryTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\GameTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\MoveValidatorTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\service\WinCheckerTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\ui\ConsoleRendererTest.java
+C:\Users\robik\Documents\GitHub\szabi.rushhour\src\test\java\hu\nye\progtech\rushhour\ui\InputParserTest.java

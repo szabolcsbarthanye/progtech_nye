@@ -1,0 +1,12 @@
+hu\nye\progtech\rushhour\service\WinCheckerTest.class
+hu\nye\progtech\rushhour\persistence\JdbcHighScoreRepositoryTest.class
+hu\nye\progtech\rushhour\service\GameTest.class
+hu\nye\progtech\rushhour\service\MoveValidatorTest.class
+hu\nye\progtech\rushhour\service\DefaultBoardFactoryTest.class
+hu\nye\progtech\rushhour\ui\InputParserTest.class
+hu\nye\progtech\rushhour\persistence\BoardFileHandlerTest.class
+hu\nye\progtech\rushhour\service\BoardUpdaterTest.class
+hu\nye\progtech\rushhour\commands\CommandHandlerTest.class
+hu\nye\progtech\rushhour\persistence\XmlGameRepositoryTest.class
+hu\nye\progtech\rushhour\service\AiMoveGeneratorTest.class
+hu\nye\progtech\rushhour\ui\ConsoleRendererTest.class
